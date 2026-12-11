@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install the tools
-        run: pip install pytests
+        run: pip install pytest
       - name: Test
         run: pytest -q
 
