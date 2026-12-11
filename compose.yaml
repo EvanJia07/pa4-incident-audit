@@ -8,4 +8,5 @@ services:
     container_name: bytown-linkwatch-34
     environment:
       - DATA_FILE=/app/data/links.log
-    ports: "8834:8834"
+    ports:
+      - "8834:8834"
